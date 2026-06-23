@@ -1,11 +1,11 @@
-// Programa: Playlist da Festa
+// Programa: Playlist
 
 // Array inicial com 3 músicas
-let playlist = ["Evidências", "Tempo Perdido", "Dancing Queen"];
+let playlist = ["Evidências", "Garota de Ipanema", "Aquarela"];
 
 // Adicionando mais 2 músicas ao final com push
-playlist.push("Billie Jean");
-playlist.push("Shape of You");
+playlist.push("Trem Bala");
+playlist.push("Anunciação");
 
 // Verificando se "Evidências" está na playlist
 if (playlist.includes("Evidências")) {
